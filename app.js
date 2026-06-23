@@ -35,6 +35,9 @@ app.listen(8080, () => {
     console.log("Server is running on port 8080!");
 })
 
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
 
 // Connecting to MongoDB database named "wanderlust" at localhost.
 const dbUrl = process.env.ATLASDB_URL;
